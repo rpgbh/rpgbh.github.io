@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RPG BH — RPG de mesa em Belo Horizonte</title>
+<meta name="description" content="Há mais de 30 anos conectando a comunidade de RPG de mesa de Belo Horizonte. Encontre uma mesa, participe dos eventos e preserve a história.">
+<link rel="icon" href="assets/logo-rpgbh.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topo">
+  <a class="marca" href="#inicio">
+    <img src="assets/logo-rpgbh.svg" alt="Logo oficial da RPG BH" width="44" height="69">
+    <span>RPG&nbsp;BH</span>
+  </a>
+  <nav class="menu" aria-label="Navegação principal">
+    <a href="#quero-jogar">Quero jogar</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#comunidade">Comunidade</a>
+    <a href="#historia">História &amp; Memória</a>
+    <a href="#faq">Iniciantes</a>
+  </nav>
+</header>
+
+<main id="inicio">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-texto">
+      <p class="hero-kicker">RPG de mesa · Belo Horizonte · desde os anos 90</p>
+      <h1>Há mais de 30 anos conectando a comunidade de RPG de Belo Horizonte</h1>
+      <p class="hero-sub">A RPG BH promove, divulga e fortalece o RPG de mesa na Região Metropolitana de Belo Horizonte — o ponto de encontro de quem quer jogar, mestrar ou só conhecer a galera.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-principal" href="#quero-jogar">Quero jogar RPG</a>
+        <a class="btn btn-secundario" href="#eventos">Próximos eventos</a>
+        <a class="btn btn-secundario" href="#comunidade">Entrar na comunidade</a>
+      </div>
+    </div>
+    <figure class="hero-cena">
+      <img src="assets/grupo-rpgbh-taverna.svg" alt="O grupo da RPG BH reunido numa taverna em volta da mesa de jogo: Anão Xman brindando, Ogre Nóce, Pirata Fábio e Clérigo Mauro" width="1600" height="1129">
+      <figcaption class="hero-legendas">
+        <a href="#quero-jogar"><strong>Anão Xman</strong><span>Quero Jogar</span></a>
+        <a href="#eventos"><strong>Ogre Nóce</strong><span>Eventos</span></a>
+        <a href="#comunidade"><strong>Pirata Fábio</strong><span>Comunidade</span></a>
+        <a href="#historia"><strong>Clérigo Mauro</strong><span>História &amp; Memória</span></a>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- 3 PILARES -->
+  <section class="secao pilares" aria-label="Os três pilares da RPG BH">
+    <article>
+      <h2>Começar a jogar</h2>
+      <p>Nunca jogou ou está voltando depois de anos? Aqui você encontra mesas abertas, sistemas para iniciantes e gente disposta a ensinar. Sem precisar ler um livro inteiro antes.</p>
+      <a href="#quero-jogar">Encontrar uma mesa →</a>
+    </article>
+    <article>
+      <h2>Participar da comunidade</h2>
+      <p>Clubes, lojas, eventos e grupos de WhatsApp onde a comunidade se encontra toda semana — em Belo Horizonte e na região metropolitana.</p>
+      <a href="#comunidade">Conhecer os clubes →</a>
+    </article>
+    <article>
+      <h2>Preservar a história</h2>
+      <p>Mais de três décadas de RPG mineiro: clubes históricos, eventos, mestres e memórias de quem construiu essa cena desde os anos 90.</p>
+      <a href="#historia">Ver a linha do tempo →</a>
+    </article>
+  </section>
+
+  <!-- PAINEL DE MESAS -->
+  <section class="secao" id="quero-jogar">
+    <h2 class="titulo-secao">Painel de Mesas</h2>
+    <p class="intro">Mesas procurando jogadores e jogadores procurando mesa. Os cartões abaixo são <strong>exemplos</strong> de como o painel vai funcionar — em breve, alimentado pela comunidade.</p>
+    <div class="filtros" role="group" aria-label="Filtrar mesas">
+      <button type="button" class="filtro ativo" data-filtro-formato="todos">Todas</button>
+      <button type="button" class="filtro" data-filtro-formato="presencial">Presencial</button>
+      <button type="button" class="filtro" data-filtro-formato="online">Online</button>
+      <label class="filtro-sistema">Sistema
+        <select id="filtro-sistema">
+          <option value="todos">Todos os sistemas</option>
+          <option value="dnd">D&amp;D</option>
+          <option value="tormenta">Tormenta20</option>
+          <option value="ordem">Ordem Paranormal</option>
+          <option value="old-dragon">Old Dragon</option>
+        </select>
+      </label>
+    </div>
+    <div class="cartoes" id="lista-mesas">
+      <article class="cartao-mesa" data-formato="presencial" data-sistema="dnd">
+        <span class="selo-exemplo">Exemplo</span>
+        <h3>[D&amp;D 5e] Campanha de fantasia clássica</h3>
+        <ul>
+          <li><strong>Vagas:</strong> 2 jogadores</li>
+          <li><strong>Local:</strong> presencial em Belo Horizonte</li>
+          <li><strong>Quando:</strong> sábados à tarde</li>
+          <li><strong>Nível:</strong> iniciantes bem-vindos</li>
+        </ul>
+        <button type="button" class="btn btn-contato" data-contato>Entrar em contato</button>
+      </article>
+      <article class="cartao-mesa" data-formato="online" data-sistema="tormenta">
+        <span class="selo-exemplo">Exemplo</span>
+        <h3>[Tormenta20] Aventura em Arton</h3>
+        <ul>
+          <li><strong>Vagas:</strong> 3 jogadores</li>
+          <li><strong>Local:</strong> online</li>
+          <li><strong>Quando:</strong> quartas à noite</li>
+          <li><strong>Nível:</strong> qualquer experiência</li>
+        </ul>
+        <button type="button" class="btn btn-contato" data-contato>Entrar em contato</button>
+      </article>
+      <article class="cartao-mesa" data-formato="presencial" data-sistema="ordem">
+        <span class="selo-exemplo">Exemplo</span>
+        <h3>[Ordem Paranormal] Investigação e terror</h3>
+        <ul>
+          <li><strong>Vagas:</strong> 1 jogador</li>
+          <li><strong>Local:</strong> presencial em Belo Horizonte</li>
+          <li><strong>Quando:</strong> domingos</li>
+          <li><strong>Nível:</strong> iniciantes bem-vindos</li>
+        </ul>
+        <button type="button" class="btn btn-contato" data-contato>Entrar em contato</button>
+      </article>
+      <article class="cartao-mesa" data-formato="online" data-sistema="old-dragon">
+        <span class="selo-exemplo">Exemplo</span>
+        <h3>[Old Dragon] Exploração old school</h3>
+        <ul>
+          <li><strong>Vagas:</strong> 4 jogadores</li>
+          <li><strong>Local:</strong> online</li>
+          <li><strong>Quando:</strong> sextas à noite</li>
+          <li><strong>Nível:</strong> qualquer experiência</li>
+        </ul>
+        <button type="button" class="btn btn-contato" data-contato>Entrar em contato</button>
+      </article>
+    </div>
+    <p class="vazio" id="mesas-vazio" hidden>Nenhuma mesa de exemplo com esse filtro — tente outra combinação.</p>
+    <p class="nota">O contato é feito sem expor o telefone de ninguém: você fala com a mesa pelo canal que o mestre indicar.</p>
+  </section>
+
+  <!-- EVENTOS -->
+  <section class="secao secao-azul" id="eventos">
+    <h2 class="titulo-secao">Próximos eventos</h2>
+    <p class="intro">A RPG BH divulga os eventos dos organizadores da comunidade. As datas em breve são anunciadas no Instagram <a href="https://www.instagram.com/rpgbh/" target="_blank" rel="noopener">@rpgbh</a> e nos perfis de cada organizador.</p>
+    <div class="cartoes">
+      <article class="cartao-evento">
+        <h3>Associação de RPG de BH</h3>
+        <p>Encontros e calendário anual de eventos de RPG em Belo Horizonte.</p>
+        <p class="quando">Datas em breve — acompanhe no Instagram @rpgbh</p>
+      </article>
+      <article class="cartao-evento">
+        <h3>Ethernalys RPG</h3>
+        <p>Eventos e mesas abertas para jogadores de todos os níveis.</p>
+        <p class="quando">Datas em breve — acompanhe no Instagram @rpgbh</p>
+      </article>
+      <article class="cartao-evento">
+        <h3>Quero Jogar RPG</h3>
+        <p>Encontros para quem quer começar a jogar e conhecer mesas novas em BH.</p>
+        <p class="quando">Datas em breve — acompanhe no Instagram @rpgbh</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- COMUNIDADE / CLUBES -->
+  <section class="secao" id="comunidade">
+    <h2 class="titulo-secao">Clubes e espaços</h2>
+    <p class="intro">Onde a comunidade se encontra. Fale direto com cada clube ou espaço para saber dias, mesas e como participar.</p>
+    <ul class="clubes">
+      <li><span class="selo-ativo">Ativo</span> Ethernalys</li>
+      <li><span class="selo-ativo">Ativo</span> Associação de RPG</li>
+      <li><span class="selo-ativo">Ativo</span> Garagem do Nerd</li>
+      <li><span class="selo-ativo">Ativo</span> Taberna dos Games</li>
+      <li><span class="selo-ativo">Ativo</span> Forja Taverna</li>
+      <li><span class="selo-ativo">Ativo</span> Covil do Mago</li>
+    </ul>
+    <p class="nota">Quer entrar nos grupos da comunidade? Os links oficiais estão em <a href="https://linktr.ee/rpgbh" target="_blank" rel="noopener">linktr.ee/rpgbh</a>. Leia as regras ao entrar.</p>
+  </section>
+
+  <!-- HISTÓRIA -->
+  <section class="secao secao-papel" id="historia">
+    <h2 class="titulo-secao">Desde os anos 90</h2>
+    <p class="intro">Um museu vivo do RPG mineiro: lojas, clubes, eventos e as pessoas que mantiveram os dados rolando por mais de 30 anos.</p>
+    <div class="timeline" role="tablist" aria-label="Linha do tempo do RPG em Belo Horizonte">
+      <button type="button" role="tab" class="marco ativo" data-marco="anos90" aria-selected="true">Anos 90</button>
+      <button type="button" role="tab" class="marco" data-marco="diad" aria-selected="false">Dia D 2008</button>
+      <button type="button" role="tab" class="marco" data-marco="butecagem" aria-selected="false">Butecagem RPG</button>
+      <button type="button" role="tab" class="marco" data-marco="hoje" aria-selected="false">Hoje</button>
+    </div>
+    <div class="marco-painel" id="marco-painel">
+      <h3 id="marco-titulo">Anos 90 — as primeiras lojas e clubes</h3>
+      <p id="marco-texto">O RPG de mesa chega a Belo Horizonte pelas livrarias e lojas especializadas. Surgem os primeiros clubes, as mesas em salas de aula e uma geração de mestres que forma a base da comunidade até hoje.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="secao" id="faq">
+    <h2 class="titulo-secao">Nunca jogou? Comece por aqui</h2>
+    <div class="faq">
+      <details>
+        <summary>Não sei nada de RPG. Posso participar?</summary>
+        <p>Pode — e deve. A maioria das mesas da comunidade recebe iniciantes, e o mestre explica as regras durante o jogo. Você não precisa ler um livro inteiro antes da primeira sessão.</p>
+      </details>
+      <details>
+        <summary>Preciso comprar dados ou livros?</summary>
+        <p>Não para começar. Muita mesa empresta dados e fichas prontas, e vários sistemas têm versões gratuitas de iniciação. Depois que pegar gosto, você monta seu kit no seu ritmo.</p>
+      </details>
+      <details>
+        <summary>Preciso ser bom de matemática ou de interpretação?</summary>
+        <p>Não. As contas são somas simples com os dados, e interpretar pode ser só dizer o que seu personagem faz — sem voz de personagem, sem teatro obrigatório.</p>
+      </details>
+      <details>
+        <summary>Quem ganha no RPG?</summary>
+        <p>Ninguém “ganha” sozinho: o grupo vence desafios junto, e o mestre não é adversário — é quem apresenta o mundo e arbitra as regras. O objetivo é se divertir e conhecer gente.</p>
+      </details>
+      <details>
+        <summary>Como encontro uma mesa?</summary>
+        <p>Use o Painel de Mesas aqui do site, apareça num evento dos organizadores ou entre nos grupos da comunidade pelos links em <a href="https://linktr.ee/rpgbh" target="_blank" rel="noopener">linktr.ee/rpgbh</a>. Diga que é iniciante — a galera ajuda.</p>
+      </details>
+      <details>
+        <summary>Quanto custa jogar?</summary>
+        <p>Começar pode custar zero: muitas mesas e eventos da comunidade são gratuitos. Alguns espaços e eventos têm entrada ou consumação — confira sempre com o organizador.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="secao cta-final">
+    <img src="assets/logo-rpgbh.svg" alt="Logo oficial da RPG BH" width="90" height="142">
+    <h2>Bora jogar?</h2>
+    <p>Se você quer apenas jogar, seja bem-vindo. Se quer ajudar, melhor ainda.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-principal" href="#quero-jogar">Quero jogar RPG</a>
+      <a class="btn btn-secundario claro" href="https://linktr.ee/rpgbh" target="_blank" rel="noopener">Links da comunidade</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <img src="assets/logo-rpgbh.svg" alt="Logo oficial da RPG BH" width="56" height="88">
+  <nav aria-label="Redes da RPG BH">
+    <a href="https://www.instagram.com/rpgbh/" target="_blank" rel="noopener">Instagram @rpgbh</a>
+    <a href="https://www.facebook.com/rpgbh" target="_blank" rel="noopener">Facebook RPG BH</a>
+    <a href="https://linktr.ee/rpgbh" target="_blank" rel="noopener">linktr.ee/rpgbh</a>
+  </nav>
+  <p>Nós apenas divulgamos — os eventos pertencem aos seus organizadores. Fale direto com cada organizador para detalhes.</p>
+  <p class="hashtags">#belohorizonte #bhz #rpgbh #rpgdemesa</p>
+  <p class="credito">Site de teste da RPG BH · Belo Horizonte, Minas Gerais</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="script.js"></script>
+</body>
+</html>
